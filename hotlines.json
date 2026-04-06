@@ -1,0 +1,80 @@
+{
+  "version": "v1.1 — January 2025",
+  "updated": "January 2025",
+  "note": "Edit this file on GitHub to update hotlines in Emergency Connect without redeploying the app. The app checks this file daily and loads new data automatically.",
+
+  "hotlines": {
+    "quezon city": [
+      { "name": "QC Fire Dept (BFP)",       "number": "(02) 8988-8231", "note": "Quezon City Fire Dept",          "category": "fire"   },
+      { "name": "QCPD Police",               "number": "(02) 8988-8339", "note": "QC Police Dept",                 "category": "crime"  },
+      { "name": "QC General Hospital",       "number": "(02) 8988-8801", "note": "Emergency room",                 "category": "health" },
+      { "name": "National Children's Hosp",  "number": "(02) 8924-6601", "note": "Pediatric emergencies",          "category": "health" },
+      { "name": "East Ave Medical Center",   "number": "(02) 8928-0611", "note": "East Ave ER",                    "category": "health" },
+      { "name": "CDRRMO Quezon City",        "number": "(02) 8925-0911", "note": "QC Disaster Office",             "category": "flood"  },
+      { "name": "QC Mayor's Hotline",        "number": "(02) 8988-4242", "note": "QC City Hall hotline",           "category": "other"  },
+      { "name": "Meralco",                   "number": "16211",          "note": "Power outage",                   "category": "power"  },
+      { "name": "Manila Water",              "number": "1627",           "note": "East zone water services",       "category": "power"  }
+    ],
+    "manila": [
+      { "name": "Manila Fire District",      "number": "(02) 8527-3762", "note": "City of Manila BFP",             "category": "fire"   },
+      { "name": "Manila Police District",    "number": "(02) 8523-0401", "note": "MPD headquarters",               "category": "crime"  },
+      { "name": "PGH Emergency",             "number": "(02) 8554-8441", "note": "Philippine General Hospital",    "category": "health" },
+      { "name": "Ospital ng Maynila",        "number": "(02) 8567-4325", "note": "City hospital",                  "category": "health" },
+      { "name": "Manila DRRMO",              "number": "(02) 8527-9741", "note": "Manila disaster office",         "category": "flood"  },
+      { "name": "Maynilad Water",            "number": "1626",           "note": "West zone water",                "category": "power"  },
+      { "name": "Meralco",                   "number": "16211",          "note": "Power outage",                   "category": "power"  }
+    ],
+    "cebu city": [
+      { "name": "BFP Cebu City",             "number": "(032) 255-0217", "note": "Cebu City Fire Dept",            "category": "fire"   },
+      { "name": "PNP Cebu City",             "number": "(032) 411-1666", "note": "Cebu City Police",               "category": "crime"  },
+      { "name": "VSMMC Emergency",           "number": "(032) 253-9891", "note": "Vicente Sotto Memorial",         "category": "health" },
+      { "name": "Cebu Doctors' University",  "number": "(032) 255-5555", "note": "Private hospital ER",            "category": "health" },
+      { "name": "Chong Hua Hospital",        "number": "(032) 255-8000", "note": "Private hospital ER",            "category": "health" },
+      { "name": "CDRRMO Cebu City",          "number": "(032) 412-2324", "note": "Cebu disaster office",           "category": "flood"  },
+      { "name": "VECO (Cebu Power)",         "number": "(032) 340-8326", "note": "Electricity outage",             "category": "power"  },
+      { "name": "MCWD (Cebu Water)",         "number": "(032) 402-8400", "note": "Water services",                 "category": "power"  }
+    ],
+    "davao city": [
+      { "name": "BFP Davao City",            "number": "(082) 221-9516", "note": "Davao City Fire Dept",           "category": "fire"   },
+      { "name": "PNP Davao City",            "number": "(082) 244-0341", "note": "Davao City Police",              "category": "crime"  },
+      { "name": "SPMC Emergency",            "number": "(082) 227-2731", "note": "Southern Phil. Med. Center",     "category": "health" },
+      { "name": "Davao Doctors Hospital",    "number": "(082) 222-8000", "note": "Private hospital ER",            "category": "health" },
+      { "name": "DRRMO Davao",               "number": "(082) 227-0860", "note": "Davao disaster office",          "category": "flood"  },
+      { "name": "DLPC (Davao Light)",        "number": "(082) 227-8020", "note": "Electricity outage",             "category": "power"  },
+      { "name": "DCWD (Davao Water)",        "number": "(082) 221-4161", "note": "Water services",                 "category": "power"  }
+    ]
+  },
+
+  "barangay": {
+    "quezon city": [
+      { "name": "Bgry. Commonwealth Hall",    "number": "(02) 8936-4545", "note": "Commonwealth, QC",              "city": "quezon city" },
+      { "name": "Bgry. Batasan Hills Hall",   "number": "(02) 8931-5105", "note": "Batasan Hills, QC",             "city": "quezon city" },
+      { "name": "Bgry. Holy Spirit Hall",     "number": "(02) 8931-6254", "note": "Holy Spirit, QC",               "city": "quezon city" },
+      { "name": "Bgry. Payatas Hall",         "number": "(02) 8952-3168", "note": "Payatas, QC",                   "city": "quezon city" },
+      { "name": "Bgry. Fairview Hall",        "number": "(02) 8934-1628", "note": "Fairview, QC",                  "city": "quezon city" },
+      { "name": "Bgry. Tandang Sora Hall",    "number": "(02) 8935-4527", "note": "Tandang Sora, QC",              "city": "quezon city" },
+      { "name": "Bgry. Novaliches Hall",      "number": "(02) 8939-6398", "note": "Novaliches, QC",                "city": "quezon city" }
+    ],
+    "manila": [
+      { "name": "Bgry. 659 Malate Hall",      "number": "(02) 8523-4172", "note": "Malate, Manila",                "city": "manila" },
+      { "name": "Bgry. 183 Tondo Hall",       "number": "(02) 8251-7384", "note": "Tondo District, Manila",        "city": "manila" },
+      { "name": "Bgry. 161 Binondo Hall",     "number": "(02) 8241-5162", "note": "Binondo (Chinatown)",           "city": "manila" },
+      { "name": "Bgry. 406 Sampaloc Hall",    "number": "(02) 8741-3256", "note": "Sampaloc, Manila",              "city": "manila" },
+      { "name": "Bgry. 854 Paco Hall",        "number": "(02) 8563-4127", "note": "Paco, Manila",                  "city": "manila" }
+    ],
+    "cebu city": [
+      { "name": "Bgry. Lahug Hall",           "number": "(032) 231-4152", "note": "Lahug, Cebu City",              "city": "cebu city" },
+      { "name": "Bgry. Banilad Hall",         "number": "(032) 232-5163", "note": "Banilad, Cebu City",            "city": "cebu city" },
+      { "name": "Bgry. Talamban Hall",        "number": "(032) 346-4124", "note": "Talamban, Cebu City",           "city": "cebu city" },
+      { "name": "Bgry. Guadalupe Hall",       "number": "(032) 253-3142", "note": "Guadalupe, Cebu City",          "city": "cebu city" },
+      { "name": "Bgry. Mabolo Hall",          "number": "(032) 232-4153", "note": "Mabolo, Cebu City",             "city": "cebu city" }
+    ],
+    "davao city": [
+      { "name": "Bgry. Poblacion Hall",       "number": "(082) 221-3124", "note": "Poblacion, Davao City",         "city": "davao city" },
+      { "name": "Bgry. Buhangin Hall",        "number": "(082) 234-4213", "note": "Buhangin, Davao City",          "city": "davao city" },
+      { "name": "Bgry. Matina Hall",          "number": "(082) 297-5132", "note": "Matina, Davao City",            "city": "davao city" },
+      { "name": "Bgry. Agdao Hall",           "number": "(082) 221-6241", "note": "Agdao, Davao City",             "city": "davao city" },
+      { "name": "Bgry. Toril Hall",           "number": "(082) 291-3142", "note": "Toril, Davao City",             "city": "davao city" }
+    ]
+  }
+}
